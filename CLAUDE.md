@@ -50,6 +50,7 @@ Cards with `card-live` class are clickable links. Cards with `card-disabled` are
 | Instagram | https://epg-instagram-dashboard.vercel.app |
 | Podcast | https://epg-simplecast-podcast.vercel.app |
 | Google Reviews | https://epg-google-reviews-dashboard.vercel.app |
+| Posting Volume | https://epg-posts-dashboard.vercel.app |
 | BDA Payback | https://bda-payback.vercel.app |
 | BDA Projection | https://bda-projection.vercel.app |
 | BDA Calls Efficiency | https://bda-calls-efficiency-dashboard.vercel.app |

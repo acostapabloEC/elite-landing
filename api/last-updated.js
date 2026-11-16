@@ -12,6 +12,7 @@ const PROJECTS = {
   'epg-simplecast-podcast': 'prj_qqqMHooXpRIGZjhLG1xeaashZ7f7',
   'epg-linkedin-company-dashboard': 'prj_OvcxTC2lbjAhhTckd03geGvd7cYz',
   'epg-instagram-company-dashboard': 'prj_Xy28COgycvtQAHr59FY8grRX9Ret',
+  'epg-posts-dashboard': 'prj_HkUcW07q6EDr5ei6LwngHIdAOCdG',
 };
 
 export default async function handler(req, res) {
