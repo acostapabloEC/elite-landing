@@ -1,11 +1,11 @@
 name: Landing page Monday check
 
-# Every Monday 7:00am Argentina time (UTC-3, no daylight saving) = 10:00 UTC.
+# Every Monday ~12:37 Argentina time = 15:37 UTC (after the dashboards have updated).
 # Checks the landing page, its "Updated X ago" feed and every dashboard link, then emails Pablo.
 # Secrets: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, EMAIL_FROM
 on:
   schedule:
-    - cron: '0 10 * * 1'
+    - cron: '37 15 * * 1'
   workflow_dispatch:
 
 permissions:
