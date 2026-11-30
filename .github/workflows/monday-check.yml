@@ -4,8 +4,7 @@ name: Landing page Monday check
 # Checks the landing page, its "Updated X ago" feed and every dashboard link, then emails Pablo.
 # Secrets: SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, EMAIL_FROM
 on:
-  schedule:
-    - cron: '37 10 * * 1'
+  # No GitHub cron: its scheduled runs came 8-12h late. Started Mondays by Vercel Cron (elite-landing/api/start-jobs.js).
   workflow_dispatch:
 
 permissions:
