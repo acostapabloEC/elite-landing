@@ -1,0 +1,6 @@
+{
+  "crons": [
+    { "path": "/api/start-jobs?job=main", "schedule": "0 10 * * 1" },
+    { "path": "/api/start-jobs?job=landing", "schedule": "0 11 * * 1" }
+  ]
+}
