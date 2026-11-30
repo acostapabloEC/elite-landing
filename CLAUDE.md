@@ -9,6 +9,10 @@ Single-file static site. This is the home base — it links to every dashboard.
 
 ---
 
+> **Operating this page + all dashboards: read the private handover first** — github.com/acostapabloEC/epg-linkedin-weekly/blob/main/docs/LANDING_HANDOVER.md (how weekly jobs run, open items, history). Also: `api/start-jobs.js` + `vercel.json` start the Monday jobs (Vercel Cron).
+
+---
+
 ## The one file to edit
 
 **`index.html`** — everything: HTML, CSS, and JS are all inline in this single file. No build step, no npm. Edit and push.
